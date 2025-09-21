@@ -1,0 +1,23 @@
+{
+  "name": "vidyapramanik-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain contracts for VidyaPramanik certificate verification",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "verify": "hardhat verify --network sepolia"
+  },
+  "keywords": ["blockchain", "ethereum", "certificate", "verification"],
+  "author": "VidyaPramanik Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.17.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
